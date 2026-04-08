@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	  <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Administrador Inicio</title>
+	<link rel="stylesheet" href="../static/style/administrador.css">
+</head>
+<body>
+    <!-- Header -->
+	<header class="header">
+		<div class="container">
+		<div class="btn-menu">
+			<label for="btn-menu">☰</label>
+		</div>
+			<div class="logo">
+				<img src="../static/fotos/EscudoRiverPlate.svg.png" alt="EscudoRiverPlate"  class="escudoriver1">
+			</div>
+			<nav class="menu">
+				<a href="#">Inicio</a>
+                <a href="#">Mi perfil</a>
+				<a href="#">Entradas</a>
+				<a href="#">Reservas</a>
+        
+		<a href="https://www.instagram.com/riverplate/" ><img src="../static/fotos/instagram.png" alt=""  class="redes"></a>
+        <a href="https://twitter.com/@RiverPlate"><img src="../static/fotos/twitter.png" alt=""  class="redes"></a>
+        <a href="https://www.youtube.com/user/cariverplatetv"><img src="../static/fotos/youtube.png" alt="" class="redes"></a>
+        
+			</nav>4
+		</div>
+	</header>
+	<div class="capa"></div>
+<input type="checkbox" id="btn-menu">
+<div class="container-menu">
+	<div class="cont-menu">
+		<nav>
+			<a href="#">Inicio</a>
+      <a href="#">Mi perfil</a>
+			<a href="#">Entradas</a>
+			<a href="#">Reservas</a>  
+			<a href="https://www.instagram.com/riverplate/" ><img src="../static/fotos/instagram.png" alt=""  class="redes"></a>
+        <a href="https://twitter.com/@RiverPlate"><img src="../static/fotos/twitter.png" alt=""  class="redes"></a>
+        <a href="https://www.youtube.com/user/cariverplatetv"><img src="../static/fotos/youtube.png" alt="" class="redes"></a>		</nav>
+		<label for="btn-menu">✖</label>
+	</div>
+</div>
+
+<main class="table" id="customers_table">
+    <section class="table__header">
+        <h1>Reservas realizadas</h1>
+      
+    </section>
+    <section class="table__body">
+       <table>
+            <thead>
+                <tr>   
+                    <th> Usuario</th>
+                    <th> Tipo mesa</th>
+                    <th> Dia de la reserva</th>
+                    <th> Horario</th>
+                    <th> Estado</th>
+                    <th> Fecha tramite de pedido/cancelacion</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for r in reservas %}
+                <tr>
+                    <td>{{ r.usuario }}</td>
+                    <td>{{ r.tipo_mesa }}</td>
+                    <td>{{ r.dia_reserva }}</td>
+                    <td>{{ r.horario }}</td>
+                    <td>
+                        {% if r.estado == 'Otorgada' %}
+                            <p class="status otorgada">Mesa Otorgada</p>
+                        {% elif r.estado == 'Cancelada' %}
+                            <p class="status cancelado">Reserva cancelada</p>
+                        {% else %}
+                            <p class="status progreso">En progreso</>
+                        {% endif %}
+                    </td>
+                <td>{{ r.fecha_tramite }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+</main>
+
+
+
+<!-- ADMINISTRADOR BODY -->
+    <main>
+        <section class="titulo_i">
+            <h2>Tipos de mesas</h2>
+        </section>
+      <section class="our-menu" id="menu">
+      <div class="sec-wp">
+          <div class="conta">
+              <div class="menu-list-row">
+                  <div class="ro" id="menu-dish">  
+                    {% for mesa in mesas %}
+                    <div class="co">
+                        <div class="box-text-center">
+                            <div class="dist-img">
+                                <img src="{{ mesa.imagen_url }}" alt="">
+                            </div>
+                            <div class="title">
+                                <h3 class="h3-title">{{ mesa.nombre }}</h3>
+                            </div>
+                            <div class="info">
+                                <ul>
+                                    <li>
+                                    <p>Cantidad de lugares</p>
+                                    <h5 class="cont_lugares">{{ mesa.lugares }}</h5> 
+                                    <b>{{ mesa.disponibilidad }}</b>
+                                </li>
+                            <li>
+                                <p>Horarios disponibles</p>
+                                <p>{{ mesa.horarios }}</p>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="dist-bottom-row">
+                        <ul>
+                            <li>
+                                <button class="add-btn"><i class="uil uil-plus"> editar</i></button>
+                            </li>
+                            <li>
+                                <button class="add-btn"><i class="uil uil-plus"> eliminar</i></button>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+  </section>
+
+  <section class="titulo_i">
+      <h2 class="xxl-title">Entradas</h2>
+  </section>
+
+  <section class="our-menu" id="menu">
+    <div class="sec-wp">
+        <div class="conta">
+            <div class="menu-list-row">
+                <div class="ro" id="menu-dish">
+
+                    {% for entrada in entradas %}
+                    <div class="co">
+                        <div class="box-text-center">
+                            <div class="dist-img">
+                                <img src="{{ entrada.imagen_url }}" alt="">
+                            </div>
+                            <div class="title">
+                                <h3 class="h3-title">{{ entrada.evento }}</h3>
+                            </div>
+                            <div class="info">
+                                <ul>
+                                    <li>
+                                        <p>{{ entrada.deporte }}</p>
+                                        <p>{{ entrada.fecha }}</p>
+                                        <p>{{ entrada.lugar }}</p>
+                                        <p>{{ entrada.detalle }}</p>
+                                        <p>_________________________________</p>
+                                        <p>Cantidad de entradas a la venta</p>
+                                        <h5 class="cont_lugares">{{ entrada.stock }}</h5> 
+                                        <b>Hay disponibilidad</b>
+                                    </li>
+                                    <li>
+                                        <p>Entradas vendidas</p>
+                                        <p>{{ entrada.vendidas }}</p>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    {% endfor %}                    
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+ 
+    </main>
+    
+                           
+<footer class="footer">
+    <div class="container">
+
+    <div class="footer-top section grid-list">
+
+        <div class="footer-brand">
+
+          <a href="#" class="logo">
+            <img src="../static/fotos/EscudoRiverPlate.svg.png" class="escudoriver1" alt="escudo">
+          </a>
+
+          <p class="footer-text">
+              Mas Monumental
+          </p>
+
+
+        </div>
+
+        <ul class="footer-list">
+
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <a href="#" class="footer-link">Inicio</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Mi perfil</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Comprar entradas</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Reservas</a>
+          </li>
+          <li>
+            <a href="#" class="footer-link">Cerrar Sesion</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Contacto</p>
+          </li>
+
+          <li class="footer-list-item">
+            <a href="https://www.whatsapp.com/channel/0029Va4YdLG5a2444Oofox47" class="footer-link"> ☎ +54 11 4789-1200</a>
+          </li>
+
+          <li class="footer-list-item">
+            <a href="mailto:club@cariverplate.com.ar" class="footer-link"> ✉ river@info.com</a>
+          </li>
+
+          <li class="footer-list-item">
+            <address class="address">
+             <a href="https://www.google.com/maps/place/Estadio+Monumental/@-34.5452995,-58.4523383,17z/data=!3m1!4b1!4m6!3m5!1s0x95bcb43ae6018ddf:0x3d7f60a75bfa308a!8m2!3d-34.5452995!4d-58.4497634!16zL20vMDVmZDM4?entry=ttu" class="footer-link"> 📍 Av. Pres. Figueroa Alcorta 7597, C1428 Cdad. Autónoma de Buenos Aires</a> 
+            </address>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p class="copyright">
+           River Plate Pagina 
+        </p>
+
+        <div class="social-list">
+        <a href="https://www.instagram.com/riverplate/" ><img src="../static/fotos/instagram.png" alt=""  class="redes"></a>
+        <a href="https://twitter.com/@RiverPlate"><img src="../static/fotos/twitter.png" alt=""  class="redes"></a>
+        <a href="https://www.youtube.com/user/cariverplatetv"><img src="../static/fotos/youtube.png" alt="" class="redes"></a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <p>⬆</p>
+  </a>
+
+</body>
+</html>

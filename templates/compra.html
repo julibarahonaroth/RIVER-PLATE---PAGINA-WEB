@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	  <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Administrador Inicio</title>
+	<link rel="stylesheet" href="../static/style/compra.css">
+</head>
+<body>
+    <!-- Header -->
+	<header class="header">
+		<div class="container">
+		<div class="btn-menu">
+			<label for="btn-menu">☰</label>
+		</div>
+			<div class="logo">
+				<img src="../static/fotos/EscudoRiverPlate.svg.png" alt="EscudoRiverPlate"  class="escudoriver1">
+			</div>
+			<nav class="menu">
+				<a href="#">Inicio</a>
+        <a href="#">Mi perfil</a>
+				<a href="#">Entradas</a>
+				<a href="#">Reservas</a>
+        
+				<a href="https://www.instagram.com/riverplate/" ><img src="../static/fotos/instagram.png" alt=""  class="redes"></a>
+        <a href="https://twitter.com/@RiverPlate"><img src="../static/fotos/twitter.png" alt=""  class="redes"></a>
+        <a href="https://www.youtube.com/user/cariverplatetv"><img src="../static/fotos/youtube.png" alt="" class="redes"></a>
+        
+			</nav>
+		</div>
+	</header>
+	<div class="capa"></div>
+<input type="checkbox" id="btn-menu">
+<div class="container-menu">
+	<div class="cont-menu">
+		<nav>
+			<a href="#">Inicio</a>
+      <a href="#">Mi perfil</a>
+			<a href="#">Entradas</a>
+			<a href="#">Reservas</a>  
+		  	<a href="https://www.instagram.com/riverplate/" ><img src="../static/fotos/instagram.png" alt=""  class="redes"></a>
+        <a href="https://twitter.com/@RiverPlate"><img src="../static/fotos/twitter.png" alt=""  class="redes"></a>
+        <a href="https://www.youtube.com/user/cariverplatetv"><img src="../static/fotos/youtube.png" alt="" class="redes"></a>		</nav>
+		
+        <label for="btn-menu">✖</label>
+	</div>
+</div>
+
+<!-- ______________ -->
+
+<main>
+    <article>
+        <section class="section hero" id="home" aria-label="home">
+            <div class="c">
+                <h1 class="h1 hero-title">COMPRA</h1>
+                <h1 class="h1 hero-subtitle">Entrada</h1>
+                <div class="dropdowns">
+                    <select class="guests-dropdown" id="guests-dropdown">
+                        <option value="1">1 ENTRADA</option>
+                        <option value="2">2 ENTRADAS</option>
+                        <option value="3">3 ENTRADAS</option>
+                        <option value="4">4 ENTRADAS</option>
+                    </select>
+                </div>
+                <button class="confirm-btn" onclick="calcularTotal()">Ver subtotal</button>
+                <button class="confirm-btn" onclick="linkPago()">PAGAR</button>
+            </div>
+        </section>
+        <script src="../static/java/jscompra.js"></script>
+    </article>
+
+
+  <!-- 
+    - #FOOTER
+      -->   
+            
+      <footer class="footer">
+        <div class="container">
+    
+        <div class="footer-top section grid-list">
+    
+            <div class="footer-brand">
+    
+              <a href="#" class="logo">
+                <img src="../static/fotos/EscudoRiverPlate.svg.png" class="escudoriver1" alt="escudo">
+              </a>
+    
+              <p class="footer-text">
+                  Mas Monumental
+              </p>
+    
+    
+            </div>
+    
+            <ul class="footer-list">
+    
+    
+            </ul>
+    
+            <ul class="footer-list">
+    
+              <li>
+                <a href="#" class="footer-link">Inicio</a>
+              </li>
+    
+              <li>
+                <a href="#" class="footer-link">Mi perfil</a>
+              </li>
+    
+              <li>
+                <a href="#" class="footer-link">Comprar entradas</a>
+              </li>
+    
+              <li>
+                <a href="#" class="footer-link">Reservas</a>
+              </li>
+              <li>
+                <a href="#" class="footer-link">Cerrar Sesion</a>
+              </li>
+    
+            </ul>
+    
+            <ul class="footer-list">
+    
+              <li>
+                <p class="footer-list-title">Contacto</p>
+              </li>
+    
+              <li class="footer-list-item">
+                <a href="https://www.whatsapp.com/channel/0029Va4YdLG5a2444Oofox47" class="footer-link"> ☎ +54 11 4789-1200</a>
+              </li>
+    
+              <li class="footer-list-item">
+                <a href="mailto:club@cariverplate.com.ar" class="footer-link"> ✉ river@info.com</a>
+              </li>
+    
+              <li class="footer-list-item">
+                <address class="address">
+                 <a href="https://www.google.com/maps/place/Estadio+Monumental/@-34.5452995,-58.4523383,17z/data=!3m1!4b1!4m6!3m5!1s0x95bcb43ae6018ddf:0x3d7f60a75bfa308a!8m2!3d-34.5452995!4d-58.4497634!16zL20vMDVmZDM4?entry=ttu" class="footer-link"> 📍 Av. Pres. Figueroa Alcorta 7597, C1428 Cdad. Autónoma de Buenos Aires</a> 
+                </address>
+              </li>
+    
+            </ul>
+    
+          </div>
+    
+          <div class="footer-bottom">
+    
+            <p class="copyright">
+               River Plate Pagina 
+            </p>
+    
+            <div class="social-list">
+              <a href="https://www.instagram.com/riverplate/" ><img src="../static/fotos/instagram.png" alt=""  class="redes"></a>
+              <a href="https://twitter.com/@RiverPlate"><img src="../static/fotos/twitter.png" alt=""  class="redes"></a>
+              <a href="https://www.youtube.com/user/cariverplatetv"><img src="../static/fotos/youtube.png" alt="" class="redes"></a>
+        
+            </div>
+    
+          </div>
+    
+        </div>
+      </footer>
+    
+      <!-- 
+        - #BACK TO TOP
+      -->
+    
+      <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+        <p>⬆</p>
+      </a>
+    
+    </body>
+    </html>
+    

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	  <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Editar Mesas</title>
+	<link rel="stylesheet" href="EditarEntradasAdmin.css">
+</head>
+<body>
+    <!-- Header -->
+	<header class="header">
+		<div class="container">
+		<div class="btn-menu">
+			<label for="btn-menu">☰</label>
+		</div>
+			<div class="logo">
+				<img src="EscudoRiverPlate.svg.png" alt="EscudoRiverPlate"  class="escudoriver1">
+			</div>
+			<nav class="menu">
+				<a href="#">Inicio</a>
+        <a href="#">Mi perfil</a>
+				<a href="#">Entradas</a>
+				<a href="#">Reservas</a>
+        
+				<a href="https://www.instagram.com/riverplate/" ><img src="instagram.png" alt=""  class="redes"></a>
+        <a href="https://twitter.com/@RiverPlate"><img src="twitter.png" alt=""  class="redes"></a>
+        <a href="https://www.youtube.com/user/cariverplatetv"><img src="youtube.png" alt="" class="redes"></a>
+        
+			</nav>
+		</div>
+	</header>
+	<div class="capa"></div>
+<input type="checkbox" id="btn-menu">
+<div class="container-menu">
+	<div class="cont-menu">
+		<nav>
+			<a href="#">Inicio</a>
+      <a href="#">Mi perfil</a>
+			<a href="#">Entradas</a>
+			<a href="#">Reservas</a>  
+			<a href="https://www.instagram.com/riverplate/" ><img src="instagram.png" alt="" class="redes"></a>
+      <a href="https://twitter.com/@RiverPlatehttps://twitter.com/@RiverPlate"><img src="twitter.png" alt="" class="redes"></a>
+      <a href="https://www.youtube.com/user/cariverplatetv"><img src="youtube.png" alt="" class="redes"></a>
+		</nav>
+		<label for="btn-menu">✖</label>
+	</div>
+</div>
+
+<!-- ADMINISTRADOR BODY -->
+    <main>
+      <section class="our-menu" id="menu">
+      <div class="sec-wp">
+          <div class="conta">
+              <div class="menu-list-row">
+                  <div class="ro" id="menu-dish">
+
+                    <div class="co" data-cat="breakfast">
+                      <div class="box-text-center">
+                          <form class="formulario" id="formulario">
+                          <div class="dist-img">
+                              <label for="img"> Subir imagen</label>
+                            <input type="file" id="img" name="img">
+                          </div>
+                          <div class="title">
+                              <input placeholder="Titulo del producto" type="text" id="titulo" name="fname">
+                          </div>
+                        <div class="info">
+                            <ul>
+                                <li>
+                                      <input placeholder="Deporte" type="text" id="deporte" name="oname">
+                                      <input placeholder="Lugar" type="text" id="lugar" name="oname">
+                                      <input placeholder="Fecha" type="text" id="fecha" name="oname">
+                                      <input placeholder="Descripcion" type="text" id="descripcion" name="oname">
+                                      <label for="lname">Cantidad de entradas a la venta</label>
+                                      <input type="number" id="entradas" name="lname">
+                                      <label class="switch">
+                                      <label for="disponibilidad" class="Tdis">Disponible</label>
+                                      <input type="checkbox" name="disponibilidad" id="disponibilidad" class="disponibilidad"> 
+                                      <span class="slider"></span>
+                                      </label>
+                                  </li>
+                            </ul>
+                        </div>
+                        <div class="dist-bottom-row">
+                            <ul>
+                                <li>
+                                  <input  type="submit"  value="Guardar" class="add-btn" id="btn-cambiar">
+                                </li>
+                                <li>
+                                  <button class="add-btn">
+                                      <h8 class="Volver-admin"> Descartar</h8>
+                                  </button>
+                              </li>
+                            </ul>
+                            <p id="mensajeError"></p>
+                            </form>
+                          </div>
+                      </div>
+                    </div>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </section>
+  <script src="EditarEntradasAdmin.js"> </script>
+    </main>
+    
+                    
+
+
+    
+        
+        
+
+    
+                
+
+        
+            
+<footer class="footer">
+    <div class="container">
+
+    <div class="footer-top section grid-list">
+
+        <div class="footer-brand">
+
+          <a href="#" class="logo">
+            <img src="EscudoRiverPlate.svg.png" class="escudoriver1" alt="escudo">
+          </a>
+
+          <p class="footer-text">
+              Mas Monumental
+          </p>
+
+
+        </div>
+
+        <ul class="footer-list">
+
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <a href="#" class="footer-link">inicio</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Mi perfil</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Comprar entradas</a>
+          </li>
+
+          <li>
+            <a href="#" class="footer-link">Reservas</a>
+          </li>
+          <li>
+            <a href="#" class="footer-link">Cerrar Sesion</a>
+          </li>
+
+        </ul>
+
+        <ul class="footer-list">
+
+          <li>
+            <p class="footer-list-title">Contacto</p>
+          </li>
+
+          <li class="footer-list-item">
+            <a href="https://www.whatsapp.com/channel/0029Va4YdLG5a2444Oofox47" class="footer-link"> ☎ +54 11 4789-1200</a>
+          </li>
+
+          <li class="footer-list-item">
+            <a href="mailto:club@cariverplate.com.ar" class="footer-link"> ✉ river@info.com</a>
+          </li>
+
+          <li class="footer-list-item">
+            <address class="address">
+             <a href="https://www.google.com/maps/place/Estadio+Monumental/@-34.5452995,-58.4523383,17z/data=!3m1!4b1!4m6!3m5!1s0x95bcb43ae6018ddf:0x3d7f60a75bfa308a!8m2!3d-34.5452995!4d-58.4497634!16zL20vMDVmZDM4?entry=ttu" class="footer-link"> 📍 Av. Pres. Figueroa Alcorta 7597, C1428 Cdad. Autónoma de Buenos Aires</a> 
+            </address>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <div class="footer-bottom">
+
+        <p class="copyright">
+           River Plate Pagina 
+        </p>
+
+        <div class="social-list">
+          <a href="https://www.instagram.com/riverplate/" ><img src="instagram.png" alt=""  class="redes" class="redes"></a>
+          <a href="https://twitter.com/@RiverPlatehttps://twitter.com/@RiverPlate"><img src="twitter.png" alt=""  class="redes"></a>
+          <a href="https://www.youtube.com/user/cariverplatetv"><img src="youtube.png" alt=""  class="redes"></a>
+
+        </div>
+
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- 
+    - #BACK TO TOP
+  -->
+
+  <a href="#top" class="back-top-btn" aria-label="back to top" data-back-top-btn>
+    <p>⬆</p>
+  </a>
+
+</body>
+</html>
